@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <EditText
+        android:id="@+id/etUsername"
+        android:hint="请输入账号"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableStart="@drawable/keyboard_icon"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:hint="请输入密码"
+        android:inputType="textPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:drawableStart="@drawable/password_icon" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:text="忘记密码？"
+        android:textColor="@color/blue"
+        android:layout_gravity="end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        style="?android:attr/borderlessButtonStyle"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="登录"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="horizontal">
+        <!-- 微信登录按钮 -->
+
+        <!-- Apple 登录 -->
+        <Button
+            android:id="@+id/btnWeChat"
+            android:text="使用微信登录"
+            android:layout_weight="20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:drawableStart="@drawable/wechat_icon"/>
+
+        <Button
+            android:id="@+id/btnApple"
+            android:text="使用Apple登录"
+            android:textAllCaps="false"
+            android:layout_weight="20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:drawableStart="@drawable/apple_icon"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn"
+        android:text="注册"
+        android:textColor="@color/blue"
+        android:layout_gravity="end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        style="?android:attr/borderlessButtonStyle" />
+
+</LinearLayout>
